@@ -1,0 +1,7 @@
+{
+  "name": "प्रण Adaptive Fitness (Naman Prabhat Sinha)",
+  "description": "A browser-based fitness game that adapts to your body using AI and computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

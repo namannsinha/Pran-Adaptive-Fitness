@@ -1,0 +1,44 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated files
+uploads/
+outputs/
+generated/
+temp/
+
+# ML
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+
+# Secrets
+*.pem
+*.key
+credentials.json
